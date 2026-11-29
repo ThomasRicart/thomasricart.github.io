@@ -2,7 +2,7 @@
 
 ## ORDONNANCEMENT
 
-* [Exercice de synthèse Ordonnancement 1](./Revision_Ordonnancement_1/Exercice_synthese_ordonnancement.md) - [Correction](./Revision_Ordonnancement_1/Exercice_synthese_ordonnancement_correction.md)
+* [Exercice de synthèse Ordonnancement 1](./Revision_Ordonnancement_1/Exercice_synthese_ordonnancement.md) - [Correction](./Revision_Ordonnancement_1/Exercice_synthese_ordonnancement_correction.md) - [Fichier Python](./Revision_Ordonnancement_1/exo_processus.py)
 * [Fiche de révision Ordonnancement 1](./Revision_Ordonnancement_1/BB01_revision_Ordonnancement.pdf) 
 * [Correction Polynésie J2 2023 Exercice 3 : processus et ordonnancement (plus court temps restant)](./Revision_Ordonnancement_1/Polynesie_J2_2023_exo3_correction.md)
 * [Correction Polynésie J1 2023 Exercice 2 : Ordonnancement par tourniquet](./Revision_Ordonnancement_1/Polynesie_J1_2023_exo2_correction.md)
@@ -17,5 +17,5 @@
 
 ## Recursivité
 
-* [Exercice de synthèse Recursivité 1](./Revision_Recursivite/Exercice_synthese_recursivite.md) - [Correction]()
+* [Exercice de synthèse Recursivité 1](./Revision_Recursivite/Exercice_synthese_Recursivite.md) - [Correction](./Revision_Recursivite/Exercice_synthese_Recursivite_correction.md)
 
