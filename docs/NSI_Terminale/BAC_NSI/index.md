@@ -12,10 +12,13 @@
 ## PROGRAMMATION ORIENTÉE OBJET
 
 * [Exercice de synthèse POO 1](./Revision_POO_1/Exercice_synthese_POO.md) - [Correction](./Revision_POO_1/Exercice_synthese_POO_correction.md)
-* [Fiche de révision POO 1](./Revision_POO_1/BB01_revision_POO-1.pdf)
+* [Fiche de révision POO 1](./Revision_POO_1/BB01_revision_POO%20-%2001.pdf)
+* [Correction des sujets de BAC](https://www.fredpeuriere.com/bac-NSI.php)
 
 
 ## Recursivité
 
 * [Exercice de synthèse Recursivité 1](./Revision_Recursivite/Exercice_synthese_Recursivite.md) - [Correction](./Revision_Recursivite/Exercice_synthese_Recursivite_correction.md)
+* [Fiche de révision Recursivité 1](./Revision_Recursivite/BB01_revision_Recursivite01.pdf)
+* [Correction des sujets de BAC](https://www.fredpeuriere.com/bac-NSI.php)
 
