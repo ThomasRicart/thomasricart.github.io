@@ -1,0 +1,38 @@
+\begin{lstlisting}[style=corrstyle]
+racine = Noeud('*', Noeud('+', Noeud('3'), Noeud('5')), Noeud('2'))
+
+def _evaluer_rec(self, noeud):
+    """Evalue recursivement le sous-arbre de racine noeud."""
+    if noeud.gauche is None and noeud.droite is None:
+        return float(noeud.valeur)
+    g = self._evaluer_rec(noeud.gauche)
+    d = self._evaluer_rec(noeud.droite)
+    if noeud.valeur == '+':
+        return g + d
+    if noeud.valeur == '-':
+        return g - d
+    if noeud.valeur == '*':
+        return g * d
+    return g / d
+
+def _infixe_rec(self, noeud):
+    """Renvoie la chaine infixe du sous-arbre de racine noeud."""
+    if noeud.gauche is None and noeud.droite is None:
+        return str(noeud.valeur)
+    return ("(" + self._infixe_rec(noeud.gauche) + " " + noeud.valeur
+            + " " + self._infixe_rec(noeud.droite) + ")")
+
+# dans construire :
+    droite = pile.pop()
+    gauche = pile.pop()
+    pile.append(Noeud(jeton, gauche, droite))
+else:
+    pile.append(Noeud(jeton))
+self.racine = pile.pop()
+
+def run(self):
+    """Saisit une expression postfixe, affiche infixe et valeur."""
+    expression = input("Expression postfixe : ")
+    self.construire(expression)
+    print(self.afficher_infixe(), "=", self.evaluer())
+\end{lstlisting}
