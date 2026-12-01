@@ -20,6 +20,7 @@ On considère la suite $(u_n)_{n \ge 0}$ définie par :
 **Question 3** (1,5 pt) — Quel appel récursif de `terme(n)` déclenche le cas de base ? 
 
 **Question 4** (1,5 pt) — En prenant $n=4$, compléter le tableau ci-dessous pour montrer la suite des appels récursifs et des valeurs renvoyées par `terme(n)`.
+
 | Fonction évaluée | Return | Valeur renvoyée |
 |----------------|----------------|-----------------|
 |  terme(4)      |                | 33|
