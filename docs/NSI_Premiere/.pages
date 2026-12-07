@@ -2,6 +2,7 @@ title: "🔵 1NSI"
 collapse: true
 
 nav:
+  - Accueil: index.md
   - 1NSI_AP_Algos_Programmation
   - 1NSI_ARSE_Arch_Reseau_SE
   - ...
