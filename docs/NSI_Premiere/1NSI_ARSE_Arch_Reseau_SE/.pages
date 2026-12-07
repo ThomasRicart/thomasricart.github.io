@@ -1,10 +1,3 @@
-title: "AP - Algos et Programmation"
+title: "ARSE Architecture Réseaux et Systèmes d'exploitation"
 collapse: true
 
-arrange:
-    - index.md
-    - AP01_Constructions_elementaires
-    - AP02_Fonctions
-    - AP03_Conditions_IF
-    - AP04_Boucles_FOR_WHILE
-    - AP05_Listes_Tuples
