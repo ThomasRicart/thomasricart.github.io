@@ -1,4 +1,4 @@
-## 🖥️ Architecture, Réseaux et Systèmes d'Exploitation
+# 🖥️ Architecture, Réseaux et Systèmes d'Exploitation
 
 Cette section explore les couches matérielles et logicielles qui permettent le fonctionnement des ordinateurs, ainsi que les mécanismes de communication en réseau.
 
