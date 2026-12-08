@@ -1,7 +1,9 @@
 # Bases de données et SQL
 
 
-* [Cours](./N205_Bases_de_Donnees.pdf)
-* [Base de données mediatheque](./mediatheque_500_entrees.sql)
+* [Cours](https://drive.google.com/file/d/1NrstpaK9QNHMvW9NDME4Eq5KiKDc3etQ/view)
+* [Document de référence](https://drive.google.com/file/d/1pUgfoSCJtfhStC48WzbpOSkliDbevrD3/view?usp=drive_link)
+* [Base de données mediatheque](https://drive.google.com/file/d/12-vPL9Qv51CB3NME0EWospad7WqsI2r1/view?usp=drive_link)
 * [Sqliteonline](https://sqliteonline.com/)
 * [SQLiteDatabaseBrowserPortable](https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.zip)
+

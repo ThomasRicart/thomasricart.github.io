@@ -4,7 +4,8 @@ Cette section explore les couches matérielles et logicielles qui permettent le 
 
 ---
 
-* [Cours complet](./N140_Architecture_OS_Reseaux.pdf)
+* [Cours complet](https://drive.google.com/file/d/1QxzGm9sApAaD3UaxaNw--fx_ECEDqa6l/view?usp=sharing)
+
 * [Simulation algèbre de Boole](https://bool.forge.apps.education.fr/)
 * [Conversion équation logique vers circuit](https://guerinludovic.forge.apps.education.fr/oh-my-diagram/logigram.html)
 * [Little Man Computer (Peter Higginson)](https://peterhigginson.co.uk/lmc/)
@@ -18,8 +19,8 @@ Cette section explore les couches matérielles et logicielles qui permettent le 
 
 Les documents de référence: 
 
-* [N142 - Circuits logiques](./N142_doc_reference_circuits_logiques.pdf)
-* [N143 - Little Man Computer](./N143_doc_reference_LMC.pdf)
-* [N144 - Commandes Linux](./N144_doc_reference_LINUX.pdf)
-* [N145 - Réseaux](./N145_doc_reference_reseaux.pdf)
-* [N146 - Cartes Microbit](./N146_doc_reference_microbit.pdf)
+* [ARSE02 - Circuits logiques]
+* [ARSE03 - Little Man Computer]
+* [ARSE04 - Commandes Linux]
+* [ARSE05 - Réseaux]
+* [ARSE06 - Cartes Microbit]
