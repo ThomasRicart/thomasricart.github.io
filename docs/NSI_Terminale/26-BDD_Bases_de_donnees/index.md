@@ -7,3 +7,8 @@
 * [Sqliteonline](https://sqliteonline.com/)
 * [SQLiteDatabaseBrowserPortable](https://github.com/sqlitebrowser/sqlitebrowser/releases/download/v3.13.1/DB.Browser.for.SQLite-v3.13.1-win64.zip)
 
+
+# TP BDD
+* [TP Star wars](https://capytale2.ac-paris.fr/web/c/7b4a-9003326/meo)
+* [TP Mondial db](https://drive.google.com/drive/folders/1OEe2ULfps6hq4OLftg0NelkZShu1zT0w?usp=drive_link)
+
