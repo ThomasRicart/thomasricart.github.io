@@ -12,3 +12,11 @@
 * [TP Star wars](https://capytale2.ac-paris.fr/web/c/7b4a-9003326/meo)
 * [TP Mondial db](https://drive.google.com/drive/folders/1OEe2ULfps6hq4OLftg0NelkZShu1zT0w?usp=drive_link)
 
+# Sujets de BAC BDD 2025
+* [Métropole – Bac NSI 2025 – Jour 1 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=1&slug=bases-de-donnees-sql-25-exo-1)
+* [Centres étrangers – Bac NSI 2025 – Jour 2 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=40&slug=bdd-sql-25-exo-1)
+* [Polynésie – Bac NSI 2025 – Jour 2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=32&slug=programmation-poo-bdd-sql-25-exo-2)
+* [Nouvelle Calédonie – Bac NSI 2025 – Jour 2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=26&slug=sql-programmation-bugs-25-exo-2)
+* [Nouvelle Calédonie – Bac NSI 2025 – Jour 1 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=23&slug=bdd-sql-poo-25-exo-2)
+* [Métropole – Bac NSI 2025 – Jour 2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=35&slug=bdd-sql-programmation-25-exo-2)
+
