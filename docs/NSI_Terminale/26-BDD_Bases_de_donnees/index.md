@@ -10,7 +10,7 @@
 
 # TP BDD
 * [TP Star wars](https://capytale2.ac-paris.fr/web/c/7b4a-9003326/meo)
-* [TP Mondial db](https://drive.google.com/file/d/1_PJwfDWbiSOuVuNsB_hx-Of_ro8eNkz9/view?usp=drive_link)
+* [TP Mondial db](https://drive.google.com/file/d/1_PJwfDWbiSOuVuNsB_hx-Of_ro8eNkz9/view?usp=drive_link) - [Base](https://drive.google.com/file/d/1UwmGoFUEo5IeRHS3WFfDPihYpBrAwF0h/view?usp=drive_link)
 
 # Sujets de BAC BDD 2025
 * [Métropole – Bac NSI 2025 – Jour 1 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=1&slug=bases-de-donnees-sql-25-exo-1)
