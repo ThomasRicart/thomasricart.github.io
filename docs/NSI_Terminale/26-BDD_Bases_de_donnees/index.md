@@ -18,12 +18,12 @@
 
 
 # Sujets de BAC BDD 2025
-|Sujet|Thèmes|
-|:---|:---|
-|[Métropole – 2025 – J1 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=1&slug=bases-de-donnees-sql-25-exo-1)|BDD , SQL|
-|[Centres étrangers – 2025 – J2 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=40&slug=bdd-sql-25-exo-1)|BDD , SQL|
-|[Polynésie – 2025 – J2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=32&slug=programmation-poo-bdd-sql-25-exo-2)|BDD, SQL, POO|
-|[Nouvelle Calédonie – 2025 – J2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=26&slug=sql-programmation-bugs-25-exo-2)|BDD, SQL, Programmation, Gestion de bugs|
-|[Nouvelle Calédonie – 2025 – J1 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=23&slug=bdd-sql-poo-25-exo-2)|BDD, SQL, POO|
-|[Métropole – 2025 – J2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=35&slug=bdd-sql-programmation-25-exo-2)|BDD, SQL, Programmation|
+|Sujet|Thèmes|Base de donnée|
+|:---|:---|:---|
+|[Métropole – 2025 – J1 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=1&slug=bases-de-donnees-sql-25-exo-1)|BDD , SQL|[Base de donnee](./guitares_slash.db)|
+|[Centres étrangers – 2025 – J2 - Exercice 1](https://www.fredpeuriere.com/bac-NSI-exo.php?id=40&slug=bdd-sql-25-exo-1)|BDD , SQL||
+|[Polynésie – 2025 – J2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=32&slug=programmation-poo-bdd-sql-25-exo-2)|BDD, SQL, POO||
+|[Nouvelle Calédonie – 2025 – J2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=26&slug=sql-programmation-bugs-25-exo-2)|BDD, SQL, Programmation, Gestion de bugs||
+|[Nouvelle Calédonie – 2025 – J1 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=23&slug=bdd-sql-poo-25-exo-2)|BDD, SQL, POO||
+|[Métropole – 2025 – J2 - Exercice 2](https://www.fredpeuriere.com/bac-NSI-exo.php?id=35&slug=bdd-sql-programmation-25-exo-2)|BDD, SQL, Programmation||
 
